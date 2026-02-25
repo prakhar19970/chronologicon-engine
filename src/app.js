@@ -3,6 +3,9 @@ const cors = require('cors');
 require('dotenv').config();
 
 const { initializeDatabase } = require('./db/init');
+const eventsRouter = require('./routes/events');
+const timelineRouter = require('./routes/timeline');
+const insightsRouter = require('./routes/insights');
 
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -15,7 +18,9 @@ app.use(express.urlencoded({ extended: true }));
 
 // ─── Routes ─────────────────────────────────────────────────────────────────
 
-// (Routes will be mounted here in subsequent commits)
+app.use('/api/events', eventsRouter);
+app.use('/api/timeline', timelineRouter);
+app.use('/api/insights', insightsRouter);
 
 // Health check
 app.get('/health', (req, res) => {
