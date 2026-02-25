@@ -1,0 +1,26 @@
+{
+  "name": "chronologicon-engine",
+  "version": "1.0.0",
+  "description": "A Node.js backend service for ingesting, managing, and querying historical event data to reconstruct and analyze timelines.",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js",
+    "db:init": "node src/db/init.js"
+  },
+  "keywords": [
+    "historical-events",
+    "timeline",
+    "nodejs",
+    "postgresql"
+  ],
+  "author": "Prakhar Shukla",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "multer": "^2.0.2",
+    "pg": "^8.18.0"
+  }
+}
